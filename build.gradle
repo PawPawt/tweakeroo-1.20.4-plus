@@ -1,0 +1,39 @@
+plugins {
+    id 'fabric-loom' version '1.9.2'
+}
+group = 'fi.dy.masa.tweakeroo'
+version = project.mod_version
+base { archivesName = 'tweakeroo-fabric-1.20.4' }
+repositories { mavenCentral() }
+dependencies {
+    minecraft "com.mojang:minecraft:1.20.4"
+    mappings "net.fabricmc:yarn:1.20.4+build.3:v2"
+    modImplementation "net.fabricmc:fabric-loader:0.16.10"
+    implementation "com.google.code.findbugs:jsr305:3.0.2"
+    modImplementation fileTree(dir:'libs', include: ['malilib*.jar','fabric-*.jar'])
+    modCompileOnly fileTree(dir:'libs', include: ['*modmenu*.jar'])
+}
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+    withSourcesJar()
+}
+loom {
+    accessWidenerPath = file('src/main/resources/tweakeroo.accesswidener')
+    mixin {defaultRefmapName = 'tweakeroo-refmap.json'}
+}
+processResources {
+    exclude '**/*.xcf', '**/xcf'
+    inputs.property 'mod_version', project.mod_version
+    filesMatching('fabric.mod.json') { expand mod_version: project.mod_version }
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+    options.compilerArgs += ['-Xmaxerrs','3000','-Xmaxwarns','3000']
+}
+jar { from('LICENSE.txt') }
+tasks.register('cpForPort') {
+    doLast { file('build').mkdirs(); file('build/classpath.txt').text=sourceSets.main.compileClasspath.asPath }
+}
+

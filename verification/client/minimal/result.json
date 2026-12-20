@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "exit": 0,
+  "jar": [
+    {
+      "id": "tweakeroo",
+      "version": "0.23.6-backport.1",
+      "sha256": "c18265811fe4aba80a73b5e8759315d26bead28afa66e64b9d6f38533e404ccd",
+      "file": "final.jar"
+    },
+    {
+      "id": "malilib",
+      "version": "0.18.3",
+      "sha256": "5c7c2343e1d7f7585828c274d4200c8117be1fd1d04e9f3a9d5a744a5ceac9d3",
+      "file": "malilib-fabric-1.20.4-0.18.3.jar"
+    }
+  ],
+  "probe": [
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE SCREEN net.minecraft.class_442",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE MOD minecraft 1.20.4",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE MOD fabricloader 0.20.1",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE MOD tweakeroo 0.23.6-backport.1",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE MOD malilib 0.18.3",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE HIDDEN true",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE MIXIN_TARGETS_LOADED 77",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE GENERIC_BINDS 16",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG Fixes 5",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG Generic 112",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG GenericHotkeys 55",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG Internal 5",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG Lists 30",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG DisableToggles 46",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG DisableHotkeys 46",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG TweakToggles 86",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG TweakHotkeys 86",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE TOGGLES config.FeatureToggle 86/86 tweakAccurateBlockPlacement,tweakAfterClicker,tweakAimLock,tweakAngelBlock,tweakAreaSelector,tweakAutoSwitchElytra,tweakBlockReachOverride,tweakBlockTypeBreakRestriction,tweakBreakingGrid,tweakBreakingRestriction,tweakBreakReplace,tweakBundleDisplay,tweakChatBackgroundColor,tweakChatPersistentText,tweakChatTimestamp,tweakCommandBlockExtraFields,tweakCustomFlyDeceleration,tweakCustomInventoryScreenScale,tweakElytraCamera,tweakEntityReachOverride,tweakEntityTypeAttackRestriction,tweakEmptyShulkerBoxesStackOnGround,tweakEmptyShulkerBoxesStack,tweakExplosionReducedParticles,tweakF3Cursor,tweakFakeSneaking,tweakFakeSneakPlacement,tweakFastBlockPlacement,tweakFastLeftClick,tweakFastRightClick,tweakFillCloneLimit,tweakFlySpeed,tweakFlexibleBlockPlacement,tweakFreeCamera,tweakGammaOverride,tweakHandRestock,tweakHangableEntityBypass,tweakHoldAttack,tweakHoldUse,tweakHotbarScroll,tweakHotbarSlotCycle,tweakHotbarSlotRandomizer,tweakHotbarSwap,tweakInventoryPreview,tweakItemUnstackingProtection,tweakLavaVisibility,tweakMapPreview,tweakMatchingSkyFog,tweakMovementKeysLast,tweakPeriodicAttack,tweakPeriodicUse,tweakPeriodicHoldAttack,tweakPeriodicHoldUse,tweakPermanentSneak,tweakPermanentSprint,tweakPlacementGrid,tweakPlacementLimit,tweakPlacementRestriction,tweakPlacementRestrictionFirst,tweakPlacementRestrictionHand,tweakPlayerInventoryPeek,tweakPotionWarning,tweakPrintDeathCoordinates,tweakPickBeforePlace,tweakPlayerListAlwaysVisible,tweakRenderEdgeChunks,tweakRenderInvisibleEntities,tweakRenderLimitEntities,tweakRepairMode,tweakScaffoldPlace,tweakSculkPulseLength,tweakSelectiveBlocksRendering,tweakSelectiveBlocksRenderOutline,tweakShulkerBoxDisplay,tweakSignCopy,tweakSnapAim,tweakSnapAimLock,tweakSneak_1.15.2,tweakSpectatorTeleport,tweakStructureBlockLimit,tweakSwapAlmostBrokenTools,tweakTabCompleteCoordinate,tweakToolSwitch,tweakWeaponSwitch,tweakYMirror,tweakZoom",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE TOGGLES config.Configs$Disable 46/46 disableArmorStandRendering,disableAxeStripping,disableBatSpawning,disableBeaconBeamRendering,disableBlockBreakingParticles,disableBlockBreakCooldown,disableClientBlockEvents,disableDoubleTapSprint,disableBossBar,disableBossFog,disableChunkRendering,disableClientEntityUpdates,disableClientLightUpdates,disableConstantChunkSaving,disableCreativeMenuInfestedBlocks,disableDeadMobRendering,disableDeadMobTargeting,disableEntityRendering,disableEntityTicking,disableFallingBlockEntityRendering,disableFirstPersonEffectParticles,disableInventoryEffectRendering,disableItemSwitchRenderCooldown,disableMobSpawnerMobRendering,disableNauseaEffect,disableNetherFog,disableNetherPortalSound,disableObserver,disableOffhandRendering,disableParticles,disablePortalGuiClosing,disableRainEffects,disableRenderingScaffolding,disableRenderDistanceFog,disableScoreboardRendering,disableShulkerBoxTooltip,disableShovelPathing,disableSignGui,disableSkyDarkness,disableSlimeBlockSlowdown,disableStatusEffectHud,disableTileEntityRendering,disableTileEntityTicking,disableVillagerTradeLocking,disableWallUnsprint,disableWorldViewBob",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE HOTKEY_BINDINGS 55/55 accurateBlockPlacementInto,accurateBlockPlacementReverse,breakingRestrictionModeColumn,breakingRestrictionModeDiagonal,breakingRestrictionModeFace,breakingRestrictionModeLayer,breakingRestrictionModeLine,breakingRestrictionModePlane,copySignText,elytraCamera,flexibleBlockPlacementAdjacent,flexibleBlockPlacementOffset,flexibleBlockPlacementRotation,flyPreset1,flyPreset2,flyPreset3,flyPreset4,flyIncrement1,flyIncrement2,freeCameraPlayerInputs,freeCameraPlayerMovement,freeCameraPresetAdd,freeCameraPresetCycle,freeCameraPresetDelete,freeCameraPresetDeleteAll,hotbarScroll,hotbarSwapBase,hotbarSwap1,hotbarSwap2,hotbarSwap3,inventoryPreview,inventoryPreviewToggleScreen,openConfigGui,openCameraPresetEditorGui,placementYMirror,playerInventoryPeek,placementRestrictionModeColumn,placementRestrictionModeDiagonal,placementRestrictionModeFace,placementRestrictionModeLayer,placementRestrictionModeLine,placementRestrictionModePlane,sitDownNearbyPets,skipAllRendering,skipWorldRendering,standUpNearbyPets,swapElytraChestplate,toggleAccuratePlacementProtocol,toggleGrabCursor,toolPick,areaSelectionOffset,areaSelectionAddToList,areaSelectionRemoveFromList,writeMapsAsImages,zoomActivate",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG_ROUNDTRIP OK",
+    "[01:36:48] [Render thread/INFO]: [STDOUT]: TWPROBE GUI GENERIC 112",
+    "[01:36:49] [Render thread/INFO]: [STDOUT]: TWPROBE GUI FIXES 5",
+    "[01:36:49] [Render thread/INFO]: [STDOUT]: TWPROBE GUI LISTS 30",
+    "[01:36:50] [Render thread/INFO]: [STDOUT]: TWPROBE GUI TWEAKS 86",
+    "[01:36:50] [Render thread/INFO]: [STDOUT]: TWPROBE GUI GENERIC_HOTKEYS 55",
+    "[01:36:50] [Render thread/INFO]: [STDOUT]: TWPROBE GUI DISABLES 46",
+    "[01:36:51] [Render thread/INFO]: [STDOUT]: TWPROBE PASS failures=0",
+    "[01:36:51] [Render thread/INFO]: Stopping!"
+  ]
+}

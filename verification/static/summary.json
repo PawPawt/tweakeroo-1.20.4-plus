@@ -1,0 +1,249 @@
+{
+  "1.20.4 原包": {
+    "file": "tweakeroo-fabric-1.20.4-0.19.4.jar",
+    "sha256": "ea9fc47c73ee448e223d748ed49c3204ede478ed44cef4b40dd55944b00336d9",
+    "version": "0.19.4",
+    "depends": {
+      "minecraft": ">=1.20.3 <=1.20.4",
+      "malilib": ">=0.18.1"
+    },
+    "package_classes": 130,
+    "max_jvm_major": 61,
+    "config_fields": 273,
+    "categories": {
+      "Configs$Disable": 44,
+      "Configs$Fixes": 3,
+      "Configs$Generic": 75,
+      "Configs$Internal": 4,
+      "Configs$Lists": 26,
+      "FeatureToggle": 77,
+      "Hotkeys": 44
+    },
+    "registered_mixins": 70,
+    "mixin_targets": 68,
+    "annotated_hooks": 134,
+    "hook_types": {
+      "Accessor": 8,
+      "Invoker": 1,
+      "Inject": 100,
+      "ModifyConstant": 5,
+      "Redirect": 17,
+      "ModifyVariable": 2,
+      "ModifyArg": 1
+    },
+    "language_keys": {
+      "en_us": 67,
+      "zh_cn": 0
+    },
+    "read_fields": 271
+  },
+  "1.21.4 目标": {
+    "file": "tweakeroo-fabric-1.21.4-0.23.6.jar",
+    "sha256": "59319baaedee64b19f341a42393b73d319f2b8297e2009f200a8d2f016c51a87",
+    "version": "0.23.6",
+    "depends": {
+      "minecraft": "1.21.4",
+      "malilib": ">=0.23.5-"
+    },
+    "package_classes": 183,
+    "max_jvm_major": 65,
+    "config_fields": 335,
+    "categories": {
+      "Configs$Disable": 46,
+      "Configs$Fixes": 4,
+      "Configs$Generic": 112,
+      "Configs$Internal": 5,
+      "Configs$Lists": 28,
+      "FeatureToggle": 85,
+      "Hotkeys": 55
+    },
+    "registered_mixins": 86,
+    "mixin_targets": 76,
+    "annotated_hooks": 176,
+    "hook_types": {
+      "Inject": 137,
+      "Redirect": 15,
+      "ModifyExpressionValue": 1,
+      "ModifyVariable": 3,
+      "Accessor": 9,
+      "ModifyConstant": 6,
+      "ModifyArg": 1,
+      "Invoker": 2,
+      "WrapOperation": 2
+    },
+    "language_keys": {
+      "en_us": 992,
+      "zh_cn": 992
+    },
+    "read_fields": 334
+  },
+  "1.20.4 候选": {
+    "file": "final.jar",
+    "sha256": "c18265811fe4aba80a73b5e8759315d26bead28afa66e64b9d6f38533e404ccd",
+    "version": "0.23.6-backport.1",
+    "depends": {
+      "minecraft": "1.20.4",
+      "fabricloader": ">=0.15.1",
+      "java": ">=17",
+      "fabric-networking-api-v1": ">=3.1.2",
+      "malilib": ">=0.18.3 <0.19"
+    },
+    "package_classes": 194,
+    "max_jvm_major": 61,
+    "config_fields": 339,
+    "categories": {
+      "Configs$Disable": 46,
+      "Configs$Fixes": 5,
+      "Configs$Generic": 112,
+      "Configs$Internal": 5,
+      "Configs$Lists": 30,
+      "FeatureToggle": 86,
+      "Hotkeys": 55
+    },
+    "registered_mixins": 87,
+    "mixin_targets": 77,
+    "annotated_hooks": 180,
+    "hook_types": {
+      "Inject": 139,
+      "Redirect": 15,
+      "ModifyArg": 2,
+      "ModifyExpressionValue": 1,
+      "ModifyVariable": 4,
+      "Accessor": 10,
+      "ModifyConstant": 5,
+      "Invoker": 1,
+      "WrapOperation": 2,
+      "ModifyArgs": 1
+    },
+    "language_keys": {
+      "en_us": 1519,
+      "zh_cn": 1519
+    },
+    "read_fields": 337
+  },
+  "原包对照目标": {
+    "same": 267,
+    "missing": 68,
+    "extra": 6,
+    "matching_type": 265,
+    "matching_id": 267,
+    "matching_binding": 265,
+    "fields_read": 267,
+    "matched_mixin_class_names": 64,
+    "matched_hook_names": 88,
+    "en_us_keys": 67,
+    "zh_cn_keys": 0,
+    "missing_fields": [
+      "Configs$Disable.DISABLE_BLOCK_BREAK_COOLDOWN",
+      "Configs$Disable.DISABLE_CLIENT_BLOCK_EVENTS",
+      "Configs$Fixes.ELYTRA_SPRINT_CANCEL",
+      "Configs$Fixes.STACKABLE_SHULKERS_IN_HOPPER_FIX",
+      "Configs$Generic.ACCURATE_PLACEMENT_PROTOCOL",
+      "Configs$Generic.ACCURATE_PLACEMENT_PROTOCOL_MODE",
+      "Configs$Generic.AREA_SELECTION_USE_ALL",
+      "Configs$Generic.BUNDLE_DISPLAY_BACKGROUND_COLOR",
+      "Configs$Generic.BUNDLE_DISPLAY_REQUIRE_SHIFT",
+      "Configs$Generic.BUNDLE_DISPLAY_ROW_WIDTH",
+      "Configs$Generic.CLIENT_PLACEMENT_VALIDATION",
+      "Configs$Generic.DEBUG_LOGGING",
+      "Configs$Generic.ENTITY_DATA_SYNC",
+      "Configs$Generic.ENTITY_DATA_SYNC_BACKUP",
+      "Configs$Generic.ENTITY_DATA_SYNC_CACHE_REFRESH",
+      "Configs$Generic.ENTITY_DATA_SYNC_CACHE_TIMEOUT",
+      "Configs$Generic.ENTITY_REACH_DISTANCE",
+      "Configs$Generic.FLY_SPEED_INCREMENT_1",
+      "Configs$Generic.FLY_SPEED_INCREMENT_2",
+      "Configs$Generic.FREE_CAMERA_SHOW_HANDS",
+      "Configs$Generic.FREE_CAMERA_SHOW_HOTBAR",
+      "Configs$Generic.FREE_CAMERA_SHOW_STATUS_BARS",
+      "Configs$Generic.INVENTORY_PREVIEW_VILLAGER_BG_COLOR",
+      "Configs$Generic.RESTRICTION_LAYER_HEIGHT",
+      "Configs$Generic.SCAFFOLD_PLACE_DISTANCE",
+      "Configs$Generic.SCAFFOLD_PLACE_VANILLA",
+      "Configs$Generic.SELECTIVE_BLOCKS_HIDE_ENTITIES",
+      "Configs$Generic.SELECTIVE_BLOCKS_HIDE_PARTICLES",
+      "Configs$Generic.SELECTIVE_BLOCKS_NO_HIT",
+      "Configs$Generic.SELECTIVE_BLOCKS_TRACK_PISTONS",
+      "Configs$Generic.SERVER_NBT_REQUEST_RATE",
+      "Configs$Generic.SHULKER_DISPLAY_ENDER_CHEST",
+      "Configs$Generic.TOOL_SWAP_ALLOW_UNENCHANTED_TO_BREAK",
+      "Configs$Generic.TOOL_SWAP_BAMBOO_USES_SWORD_FIRST",
+      "Configs$Generic.TOOL_SWAP_BETTER_ENCHANTS",
+      "Configs$Generic.TOOL_SWAP_NEEDS_SHEARS_FIRST",
+      "Configs$Generic.TOOL_SWAP_PREFER_SILK_TOUCH",
+      "Configs$Generic.TOOL_SWAP_SILK_TOUCH_FIRST",
+      "Configs$Generic.TOOL_SWAP_SILK_TOUCH_ORES",
+      "Configs$Generic.TOOL_SWAP_SILK_TOUCH_OVERRIDE",
+      "Configs$Generic.WEAPON_SWAP_BETTER_ENCHANTS",
+      "Configs$Generic.ZOOM_RESET_FOV_ON_ACTIVATE",
+      "Configs$Internal.SHULKER_MAX_STACK_SIZE",
+      "Configs$Lists.SELECTIVE_BLOCKS_BLACKLIST",
+      "Configs$Lists.SELECTIVE_BLOCKS_LIST_TYPE",
+      "Configs$Lists.SELECTIVE_BLOCKS_WHITELIST",
+      "Configs$Lists.SILK_TOUCH_OVERRIDE",
+      "FeatureToggle.TWEAK_AREA_SELECTOR",
+      "FeatureToggle.TWEAK_AUTO_SWITCH_ELYTRA",
+      "FeatureToggle.TWEAK_BREAK_REPLACE",
+      "FeatureToggle.TWEAK_BUNDLE_DISPLAY",
+      "FeatureToggle.TWEAK_ENTITY_REACH_OVERRIDE",
+      "FeatureToggle.TWEAK_MATCHING_SKY_FOG",
+      "FeatureToggle.TWEAK_SCAFFOLD_PLACE",
+      "FeatureToggle.TWEAK_SELECTIVE_BLOCKS_RENDERING",
+      "FeatureToggle.TWEAK_SELECTIVE_BLOCKS_RENDER_OUTLINE",
+      "Hotkeys.AREA_SELECTION_ADD_TO_LIST",
+      "Hotkeys.AREA_SELECTION_OFFSET",
+      "Hotkeys.AREA_SELECTION_REMOVE_FROM_LIST",
+      "Hotkeys.FLY_INCREMENT_1",
+      "Hotkeys.FLY_INCREMENT_2",
+      "Hotkeys.FREE_CAMERA_PRESET_ADD",
+      "Hotkeys.FREE_CAMERA_PRESET_CYCLE",
+      "Hotkeys.FREE_CAMERA_PRESET_DELETE",
+      "Hotkeys.FREE_CAMERA_PRESET_DELETE_ALL",
+      "Hotkeys.INVENTORY_PREVIEW_TOGGLE_SCREEN",
+      "Hotkeys.OPEN_CAMERA_PRESET_EDITOR_GUI",
+      "Hotkeys.TOGGLE_AP_PROTOCOL"
+    ],
+    "type_changes": [
+      "Configs$Generic.FREE_CAMERA_PLAYER_INPUTS",
+      "Configs$Generic.FREE_CAMERA_PLAYER_MOVEMENT"
+    ],
+    "name_changes": [],
+    "binding_changes": [
+      "Configs$Generic.FREE_CAMERA_PLAYER_INPUTS",
+      "Configs$Generic.FREE_CAMERA_PLAYER_MOVEMENT"
+    ],
+    "unread": []
+  },
+  "候选对照目标": {
+    "same": 335,
+    "missing": 0,
+    "extra": 4,
+    "matching_type": 335,
+    "matching_id": 335,
+    "matching_binding": 335,
+    "fields_read": 335,
+    "matched_mixin_class_names": 85,
+    "matched_hook_names": 168,
+    "en_us_keys": 992,
+    "zh_cn_keys": 992,
+    "missing_fields": [],
+    "type_changes": [],
+    "name_changes": [],
+    "binding_changes": [],
+    "unread": []
+  },
+  "前置静态签名核对": {
+    "id": "malilib",
+    "version": "0.18.3",
+    "sha256": "5c7c2343e1d7f7585828c274d4200c8117be1fd1d04e9f3a9d5a744a5ceac9d3",
+    "count": 323,
+    "counts": {
+      "有声明": 323
+    },
+    "depends": {
+      "minecraft": ">=1.20.3 <=1.20.4",
+      "fabric-networking-api-v1": ">=3.0.8",
+      "fabric-resource-loader-v0": "*"
+    }
+  }
+}

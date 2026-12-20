@@ -1,0 +1,180 @@
+package fi.dy.masa.tweakeroo.event;
+
+import java.nio.file.Files;
+import java.nio.file.Path;
+import javax.annotation.Nullable;
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+
+import net.minecraft.client.MinecraftClient;
+import net.minecraft.client.world.ClientWorld;
+import net.minecraft.registry.DynamicRegistryManager;
+
+import fi.dy.masa.malilib.interfaces.IWorldLoadListener;
+import fi.dy.masa.malilib.util.FileUtils;
+import fi.dy.masa.malilib.util.JsonUtils;
+import fi.dy.masa.malilib.util.StringUtils;
+import fi.dy.masa.tweakeroo.Reference;
+import fi.dy.masa.tweakeroo.Tweakeroo;
+import fi.dy.masa.tweakeroo.config.Configs;
+import fi.dy.masa.tweakeroo.config.FeatureToggle;
+import fi.dy.masa.tweakeroo.data.CachedTagManager;
+import fi.dy.masa.tweakeroo.data.CameraPresetManager;
+import fi.dy.masa.tweakeroo.data.DataManager;
+import fi.dy.masa.tweakeroo.data.EntityDataManager;
+import fi.dy.masa.tweakeroo.tweaks.RenderTweaks;
+import fi.dy.masa.tweakeroo.util.MiscUtils;
+
+public class WorldLoadListener implements IWorldLoadListener
+{
+    public void onWorldLoadImmutable(DynamicRegistryManager.Immutable immutable)
+    {
+        RenderTweaks.setDynamicRegistryManager(immutable);
+    }
+
+    @Override
+    public void onWorldLoadPre(@Nullable ClientWorld worldBefore, @Nullable ClientWorld worldAfter, MinecraftClient mc)
+    {
+        // Always disable the Free Camera mode when leaving the world or switching dimensions
+        FeatureToggle.TWEAK_FREE_CAMERA.setBooleanValue(false);
+
+		if (worldBefore != null)
+		{
+//			this.writeDataPerDimension();
+
+			// Quitting to main menu
+			if (worldAfter == null)
+			{
+				this.writeDataGlobal();
+			}
+		}
+
+        if (worldAfter != null)
+        {
+            onWorldLoadImmutable(worldAfter.getRegistryManager().toImmutable());
+            EntityDataManager.getInstance().onWorldPre();
+        }
+    }
+
+    @Override
+    public void onWorldLoadPost(@Nullable ClientWorld worldBefore, @Nullable ClientWorld worldAfter, MinecraftClient mc)
+    {
+        DataManager.getInstance().reset(worldAfter == null);
+        EntityDataManager.getInstance().reset(worldAfter == null);
+        fi.dy.masa.tweakeroo.renderer.InventoryOverlayHandler.getInstance().reset();
+
+        if (worldBefore == null)
+        {
+            if (FeatureToggle.TWEAK_GAMMA_OVERRIDE.getBooleanValue())
+            {
+                FeatureToggle.TWEAK_GAMMA_OVERRIDE.setBooleanValue(false);
+	            MiscUtils.toggleGammaOverrideWithMessage();
+            }
+        }
+
+        // Logging in to a world or changing dimensions or respawning
+        if (worldAfter != null)
+        {
+            if (worldBefore == null)
+            {
+                CameraPresetManager.getInstance().clear(false);
+                this.readStoredDataGlobal();
+            }
+
+//	        this.readStoredDataPerDimension();
+	        EntityDataManager.getInstance().onWorldJoin();
+	        CachedTagManager.startCache();
+        }
+        else
+        {
+            Configs.Internal.SHULKER_MAX_STACK_SIZE.resetToDefault();
+        }
+    }
+
+//	private void writeDataPerDimension()
+//	{
+//		Path file = getCurrentStorageFile(false);
+//		JsonObject root = new JsonObject();
+//
+//		root.add("camera_presets", CameraPresetCache.getInstance().toJson());
+//
+//		JsonUtils.writeJsonToFile(root, file.toFile());
+//	}
+
+    private void writeDataGlobal()
+    {
+        Path file = getCurrentStorageFile(true);
+        JsonObject root = new JsonObject();
+        if (Files.isRegularFile(file)) {
+            JsonElement previous = JsonUtils.parseJsonFile(file.toFile());
+            if (previous == null || !previous.isJsonObject()) {
+                Tweakeroo.LOGGER.warn("Leaving unreadable preset data untouched: {}",file);
+                return;
+            }
+            root = previous.getAsJsonObject();
+        }
+        if (!CameraPresetManager.getInstance().isEmpty()) {
+            root.add("camera_presets", CameraPresetManager.getInstance().toJson());
+        } else if (root.remove("camera_presets") == null) {
+            return;
+        }
+        JsonUtils.writeJsonToFile(root, file.toFile());
+    }
+
+//	private void readStoredDataPerDimension()
+//	{
+//		// Per-dimension file
+//		Path file = getCurrentStorageFile(false);
+//		JsonElement element = JsonUtils.parseJsonFile(file.toFile());
+//
+//		if (element != null && element.isJsonObject())
+//		{
+//			JsonObject root = element.getAsJsonObject();
+//
+//			if (JsonUtils.hasObject(root, "camera_presets"))
+//			{
+//				CameraPresetCache.getInstance().fromJson(JsonUtils.getNestedObject(root, "camera_presets", false));
+//			}
+//		}
+//	}
+
+    private void readStoredDataGlobal()
+    {
+        // Global file
+        Path file = getCurrentStorageFile(true);
+        JsonElement element = JsonUtils.parseJsonFile(file.toFile());
+
+        if (element != null && element.isJsonObject())
+        {
+            JsonObject root = element.getAsJsonObject();
+
+            if (JsonUtils.hasObject(root, "camera_presets"))
+            {
+                CameraPresetManager.getInstance().fromJson(JsonUtils.getNestedObject(root, "camera_presets", false));
+            }
+        }
+    }
+
+    public static Path getCurrentConfigDirectory()
+    {
+        return FileUtils.getConfigDirectory().toPath().resolve(Reference.MOD_ID);
+    }
+
+    private static Path getCurrentStorageFile(boolean globalData)
+    {
+        Path saveDir = getCurrentConfigDirectory();
+
+        if (!Files.exists(saveDir))
+        {
+            saveDir.toFile().mkdirs();
+            //Tweakeroo.debugLog("getCurrentStorageFile(): Creating directory '{}'.", saveDir.toAbsolutePath());
+        }
+
+        if (!Files.isDirectory(saveDir))
+        {
+            Tweakeroo.LOGGER.warn("getCurrentStorageFile(): Failed to create the config directory '{}'", saveDir.toAbsolutePath());
+        }
+
+        return saveDir.resolve(StringUtils.getStorageFileName(globalData, "", ".json", Reference.MOD_ID + "_default"));
+    }
+}

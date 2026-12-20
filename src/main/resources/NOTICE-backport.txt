@@ -1,0 +1,12 @@
+Tweakeroo 0.23.6-backport.1 for Minecraft 1.20.4 / Fabric
+Unofficial modified version. This build is not an upstream release.
+Original Tweakeroo by masa, maintained by Sakura Ryoko and contributors.
+https://github.com/sakura-ryoko/tweakeroo
+Upstream 1.21.4-0.23.6, 2c041ec4497b8b5e83e23a6ff83d4370199ec596
+1.20.4 adaptations based in part on LTS/1.20.4, 8c7b342a654df32032fad51b779d6c25a30e2978
+Some block and inventory helpers adapted from MaLiLib by masa and contributors.
+https://github.com/sakura-ryoko/malilib
+1.21.4-0.23.5, aa2aceafbb50572035c3635e7b6d0c54d9d6b7c1
+Modified 2026-12-21 for 1.20.4 game APIs, mappings, rendering, inventory, camera,
+networking, MaLiLib 0.18.3, old config migration and backup, and build tooling.
+Distributed under GNU LGPL v3. See LICENSE.txt and the accompanying source archive.

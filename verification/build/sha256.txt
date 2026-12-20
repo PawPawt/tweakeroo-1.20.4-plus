@@ -1,0 +1,2 @@
+c18265811fe4aba80a73b5e8759315d26bead28afa66e64b9d6f38533e404ccd  tweakeroo-fabric-1.20.4-0.23.6-backport.1.jar
+c18265811fe4aba80a73b5e8759315d26bead28afa66e64b9d6f38533e404ccd  source-rebuild/tweakeroo-fabric-1.20.4-0.23.6-backport.1.jar

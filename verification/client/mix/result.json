@@ -1,0 +1,87 @@
+{
+  "success": true,
+  "exit": 0,
+  "jar": [
+    {
+      "id": "tweakeroo",
+      "version": "0.23.6-backport.1",
+      "sha256": "c18265811fe4aba80a73b5e8759315d26bead28afa66e64b9d6f38533e404ccd",
+      "file": "final.jar"
+    },
+    {
+      "id": "malilib",
+      "version": "0.18.3",
+      "sha256": "5c7c2343e1d7f7585828c274d4200c8117be1fd1d04e9f3a9d5a744a5ceac9d3",
+      "file": "malilib-fabric-1.20.4-0.18.3.jar"
+    },
+    {
+      "id": "fabric-api",
+      "version": "0.97.3+1.20.4",
+      "sha256": "5c11c93b21e0fbcd83dd11c6059479143f3d422bceac4153c3e55806ba9371f1",
+      "file": "fabric-api-0.97.3+1.20.4.jar"
+    },
+    {
+      "id": "modmenu",
+      "version": "9.2.0",
+      "sha256": "2579f6d00f8adbfabf40d9ca562c815313af651869f4db3eaa0f011223e26385",
+      "file": "[模组菜单] modmenu-9.2.0.jar"
+    },
+    {
+      "id": "carpet",
+      "version": "1.4.128+v231205",
+      "sha256": "d8e5cf2184848fd78d482f23554ed814db2094acd37fab62d8ce7379d3ba02ca",
+      "file": "[地毯] fabric-carpet-1.20.3-1.4.128+v231205.jar"
+    },
+    {
+      "id": "minihud",
+      "version": "0.30.2",
+      "sha256": "db8fa077d9defb1efa1c3d692358d9f6bccaa80ffaad17ea1e58037303844581",
+      "file": "[迷你HUD] minihud-fabric-1.20.4-0.30.2.jar"
+    },
+    {
+      "id": "litematica",
+      "version": "0.17.4",
+      "sha256": "24c9469ddca8807429e0da058f5cef162e6f4ba6d259e48009445c5ead384153",
+      "file": "[投影] litematica-fabric-1.20.4-0.17.4.jar"
+    },
+    {
+      "id": "itemscroller",
+      "version": "0.22.0",
+      "sha256": "39f4ec766cbd46e47bf5afa2939c4fc35105abe0c076e62be3f803f220c50a59",
+      "file": "[物品滚轮] itemscroller-fabric-1.20.4-0.22.0.jar"
+    }
+  ],
+  "probe": [
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE SCREEN net.minecraft.class_442",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE MOD minecraft 1.20.4",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE MOD fabricloader 0.20.1",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE MOD tweakeroo 0.23.6-backport.1",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE MOD malilib 0.18.3",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE MOD fabric-api 0.97.3+1.20.4",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE MOD modmenu 9.2.0",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE HIDDEN true",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE MIXIN_TARGETS_LOADED 77",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE GENERIC_BINDS 16",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG Fixes 5",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG Generic 113",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG GenericHotkeys 56",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG Internal 5",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG Lists 30",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG DisableToggles 46",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG DisableHotkeys 46",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG TweakToggles 86",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG TweakHotkeys 86",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE TOGGLES config.FeatureToggle 86/86 tweakAccurateBlockPlacement,tweakAfterClicker,tweakAimLock,tweakAngelBlock,tweakAreaSelector,tweakAutoSwitchElytra,tweakBlockReachOverride,tweakBlockTypeBreakRestriction,tweakBreakingGrid,tweakBreakingRestriction,tweakBreakReplace,tweakBundleDisplay,tweakChatBackgroundColor,tweakChatPersistentText,tweakChatTimestamp,tweakCommandBlockExtraFields,tweakCustomFlyDeceleration,tweakCustomInventoryScreenScale,tweakElytraCamera,tweakEntityReachOverride,tweakEntityTypeAttackRestriction,tweakEmptyShulkerBoxesStackOnGround,tweakEmptyShulkerBoxesStack,tweakExplosionReducedParticles,tweakF3Cursor,tweakFakeSneaking,tweakFakeSneakPlacement,tweakFastBlockPlacement,tweakFastLeftClick,tweakFastRightClick,tweakFillCloneLimit,tweakFlySpeed,tweakFlexibleBlockPlacement,tweakFreeCamera,tweakGammaOverride,tweakHandRestock,tweakHangableEntityBypass,tweakHoldAttack,tweakHoldUse,tweakHotbarScroll,tweakHotbarSlotCycle,tweakHotbarSlotRandomizer,tweakHotbarSwap,tweakInventoryPreview,tweakItemUnstackingProtection,tweakLavaVisibility,tweakMapPreview,tweakMatchingSkyFog,tweakMovementKeysLast,tweakPeriodicAttack,tweakPeriodicUse,tweakPeriodicHoldAttack,tweakPeriodicHoldUse,tweakPermanentSneak,tweakPermanentSprint,tweakPlacementGrid,tweakPlacementLimit,tweakPlacementRestriction,tweakPlacementRestrictionFirst,tweakPlacementRestrictionHand,tweakPlayerInventoryPeek,tweakPotionWarning,tweakPrintDeathCoordinates,tweakPickBeforePlace,tweakPlayerListAlwaysVisible,tweakRenderEdgeChunks,tweakRenderInvisibleEntities,tweakRenderLimitEntities,tweakRepairMode,tweakScaffoldPlace,tweakSculkPulseLength,tweakSelectiveBlocksRendering,tweakSelectiveBlocksRenderOutline,tweakShulkerBoxDisplay,tweakSignCopy,tweakSnapAim,tweakSnapAimLock,tweakSneak_1.15.2,tweakSpectatorTeleport,tweakStructureBlockLimit,tweakSwapAlmostBrokenTools,tweakTabCompleteCoordinate,tweakToolSwitch,tweakWeaponSwitch,tweakYMirror,tweakZoom",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE TOGGLES config.Configs$Disable 46/46 disableArmorStandRendering,disableAxeStripping,disableBatSpawning,disableBeaconBeamRendering,disableBlockBreakingParticles,disableBlockBreakCooldown,disableClientBlockEvents,disableDoubleTapSprint,disableBossBar,disableBossFog,disableChunkRendering,disableClientEntityUpdates,disableClientLightUpdates,disableConstantChunkSaving,disableCreativeMenuInfestedBlocks,disableDeadMobRendering,disableDeadMobTargeting,disableEntityRendering,disableEntityTicking,disableFallingBlockEntityRendering,disableFirstPersonEffectParticles,disableInventoryEffectRendering,disableItemSwitchRenderCooldown,disableMobSpawnerMobRendering,disableNauseaEffect,disableNetherFog,disableNetherPortalSound,disableObserver,disableOffhandRendering,disableParticles,disablePortalGuiClosing,disableRainEffects,disableRenderingScaffolding,disableRenderDistanceFog,disableScoreboardRendering,disableShulkerBoxTooltip,disableShovelPathing,disableSignGui,disableSkyDarkness,disableSlimeBlockSlowdown,disableStatusEffectHud,disableTileEntityRendering,disableTileEntityTicking,disableVillagerTradeLocking,disableWallUnsprint,disableWorldViewBob",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE HOTKEY_BINDINGS 55/55 accurateBlockPlacementInto,accurateBlockPlacementReverse,breakingRestrictionModeColumn,breakingRestrictionModeDiagonal,breakingRestrictionModeFace,breakingRestrictionModeLayer,breakingRestrictionModeLine,breakingRestrictionModePlane,copySignText,elytraCamera,flexibleBlockPlacementAdjacent,flexibleBlockPlacementOffset,flexibleBlockPlacementRotation,flyPreset1,flyPreset2,flyPreset3,flyPreset4,flyIncrement1,flyIncrement2,freeCameraPlayerInputs,freeCameraPlayerMovement,freeCameraPresetAdd,freeCameraPresetCycle,freeCameraPresetDelete,freeCameraPresetDeleteAll,hotbarScroll,hotbarSwapBase,hotbarSwap1,hotbarSwap2,hotbarSwap3,inventoryPreview,inventoryPreviewToggleScreen,openConfigGui,openCameraPresetEditorGui,placementYMirror,playerInventoryPeek,placementRestrictionModeColumn,placementRestrictionModeDiagonal,placementRestrictionModeFace,placementRestrictionModeLayer,placementRestrictionModeLine,placementRestrictionModePlane,sitDownNearbyPets,skipAllRendering,skipWorldRendering,standUpNearbyPets,swapElytraChestplate,toggleAccuratePlacementProtocol,toggleGrabCursor,toolPick,areaSelectionOffset,areaSelectionAddToList,areaSelectionRemoveFromList,writeMapsAsImages,zoomActivate",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE CONFIG_ROUNDTRIP OK",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE GUI GENERIC 112",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE GUI FIXES 5",
+    "[01:33:07] [Render thread/INFO]: [STDOUT]: TWPROBE GUI LISTS 30",
+    "[01:33:08] [Render thread/INFO]: [STDOUT]: TWPROBE GUI TWEAKS 86",
+    "[01:33:08] [Render thread/INFO]: [STDOUT]: TWPROBE GUI GENERIC_HOTKEYS 55",
+    "[01:33:09] [Render thread/INFO]: [STDOUT]: TWPROBE GUI DISABLES 46",
+    "[01:33:09] [Render thread/INFO]: [STDOUT]: TWPROBE PASS failures=0",
+    "[01:33:09] [Render thread/INFO]: Stopping!"
+  ]
+}
